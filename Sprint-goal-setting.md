@@ -1,10 +1,10 @@
-## Research Goals
+## RESEARCH GOALS
 
 1. Survey on uncertainty estimation methods for Keypoint detection
 2. Comparison of uncertainty estimation methods for Keypoint detection
 3. Implementation of uncertainty estimation methods on robot grasping application
 ---
-## Sprint Goals
+## SPRINT GOALS
 ---
 
 ## August 15
