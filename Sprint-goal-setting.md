@@ -11,4 +11,11 @@
 3. &#x2713; Dataloader for Cornell Grasp Dataset
 4. &#x2713; Proposal completion
 ---
-## 
+## September 15
+
+1. Submit thesis application
+2. Train model for GNLL
+3. Report on UCI datasets results
+---
+
+
