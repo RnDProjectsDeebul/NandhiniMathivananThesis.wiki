@@ -4,6 +4,9 @@
 2. Comparison of uncertainty estimation methods for Keypoint detection
 3. Implementation of uncertainty estimation methods on robot grasping application
 ---
+## sprint Goals
+---
+
 ## August 15
 
 1. &#x2713; Work on UCI datasets
