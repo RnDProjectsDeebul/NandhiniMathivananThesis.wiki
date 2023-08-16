@@ -22,6 +22,7 @@
 4. Report on UCI datasets results in a paper format
 5. Add neptune logging
 6. Code review of training pipeline
+7. Revise research goal
 ---
 
 
