@@ -15,7 +15,7 @@
 
 1. Submit thesis application
 2. Train model for all loss functions
-3. > Plot evaluation results
+3. Plot evaluation results for Cornell Grasp Dataset 
 4. Report on UCI datasets results
 ---
 
