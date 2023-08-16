@@ -4,7 +4,7 @@
 2. Comparison of uncertainty estimation methods for Keypoint detection
 3. Implementation of uncertainty estimation methods on robot grasping application
 ---
-## sprint Goals
+## Sprint Goals
 ---
 
 ## August 15
