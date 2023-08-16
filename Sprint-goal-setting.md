@@ -7,8 +7,8 @@
 ## August 15
 
 1. &#x2713; Work on UCI datasets
-2. Plot comparison Graphs - Interval score & RMSE
-3. Dataloader for Cornell Grasp Dataset
-4. Proposal completion
+2. &#x2713; Plot comparison Graphs - Interval score & RMSE
+3. &#x2713; Dataloader for Cornell Grasp Dataset
+4. &#x2713; Proposal completion
 ---
 ## 
