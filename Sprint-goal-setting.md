@@ -7,13 +7,6 @@
 ## SPRINT GOALS
 ---
 
-## August 15
-
-1. &#x2713; Work on UCI datasets
-2. &#x2713; Plot comparison Graphs - Interval score & RMSE
-3. &#x2713; Dataloader for Cornell Grasp Dataset
-4. &#x2713; Proposal completion
----
 ## September 15
 
 1. Submit thesis application
@@ -23,6 +16,14 @@
 5. Add neptune logging
 6. Code review of training pipeline
 7. Revise research goal
+---
+## August 15
+
+1. &#x2713; Work on UCI datasets
+2. &#x2713; Plot comparison Graphs - Interval score & RMSE
+3. &#x2713; Dataloader for Cornell Grasp Dataset
+4. &#x2713; Proposal completion
+
 ---
 
 
