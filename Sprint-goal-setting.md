@@ -14,8 +14,9 @@
 ## September 15
 
 1. Submit thesis application
-2. Train model for GNLL
-3. Report on UCI datasets results
+2. Train model for all loss functions
+3. Plot evaluation results
+4. Report on UCI datasets results
 ---
 
 
