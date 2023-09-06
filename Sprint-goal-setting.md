@@ -9,11 +9,11 @@
 
 ## September 15
 
-1. Submit thesis application
+1. &#x2713; Submit thesis application
 2. Train model for two loss functions
 3. Plot evaluation results for Cornell Grasp Dataset 
 4. Report on UCI datasets results in a paper format
-5. Add neptune logging
+5. &#x2713; Add neptune logging
 6. Code review of training pipeline
 7. Revise research goal
 ---
