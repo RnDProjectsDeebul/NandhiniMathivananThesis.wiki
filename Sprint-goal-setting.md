@@ -8,6 +8,8 @@
 ---
 ## October 15
 1. Development of a Gaussian uncertainty model and implementing it on the Kinovo robot.
+    * Without albumentations
+
 ---
 ## September 15
 
