@@ -8,7 +8,12 @@
 ---
 ## October 15
 1. Development of a Gaussian uncertainty model and implementing it on the Kinovo robot.
-    * Without albumentations
+  - Without albumentations
+  - Finding best pose for grasping using uncertainty metric
+  - plot uncertainty distributions on images
+  - Try introducing minor albumentation techniques in the dataloader and check the performance
+  - Robot implementation
+
 
 ---
 ## September 15
