@@ -6,7 +6,9 @@
 ---
 ## SPRINT GOALS
 ---
-
+## October 15
+1. Development of a Gaussian uncertainty model and implementing it on the Kinovo robot.
+---
 ## September 15
 
 1. &#x2713; Submit thesis application
