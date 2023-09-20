@@ -14,6 +14,10 @@
     - Try introducing minor albumentation techniques in the dataloader and check the performance
     - Robot implementation
 
+2. Comparison between Gaussian and Generalised Gaussian
+3. Mid term report (UCI, Comparison)
+
+
 
 ---
 ## September 15
